@@ -30,12 +30,13 @@ export default function AboutPage() {
       <section id="story" className="mx-auto max-w-6xl scroll-mt-28 px-4 pb-12 sm:px-6">
         <Reveal className="grid gap-8 text-lg leading-relaxed text-muted-foreground md:grid-cols-3">
           <p>
-            A degree in History from the University of Delhi taught me that every story deserves to be told well. Design, video editing and animation
+            Studying History at the University of Delhi has taught me that every story deserves to be told well. Design, video editing and animation
             are how I do it.
           </p>
           <p>
-            Since 2024 I&apos;ve designed for Musafir Media Publications in New Delhi, rising from Graphic &amp; Web Designer to Head Designer and then
-            Production Head, and running The Musafir Podcast&apos;s YouTube channel end to end. I also design for Booking Junction, a B2B travel company.
+            Today I&apos;m the full-time designer at Booking Junction, a B2B travel company. Before that, I spent two years at Musafir Media Publications
+            in New Delhi, rising from Graphic &amp; Web Designer to Head Designer and then Production Head, and running The Musafir Podcast&apos;s YouTube
+            channel end to end.
           </p>
           <p>
             Alongside that I create for two own brands: Bhujangyy, for cinematic Sikh storytelling, and Vectoristory, where ancient sacred stories are

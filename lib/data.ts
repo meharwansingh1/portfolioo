@@ -150,11 +150,11 @@ export const projects: Project[] = [
   {
     slug: "booking-junction",
     title: "Booking Junction",
-    kind: "Design partner",
+    kind: "Full-time · Remote",
     year: "Mar 2026 — now",
     summary:
-      "I handle design for Booking Junction, a B2B travel company: event posters, daily posts and destination reels for their Instagram.",
-    highlights: ["Event posters and daily social posts", "Destination reels: Japan, Bali, Europe, Dubai and more"],
+      "I'm the full-time designer at Booking Junction, a B2B travel company — I own all of the brand's design: event posters, daily posts, flyers, reels and motion videos for their hotel bookings.",
+    highlights: ["Event posters, flyers and daily social posts", "Motion videos with voiceover for B2B partners", "Destination reels: Japan, Bali, Europe, Dubai and more"],
     tags: ["Social design", "Posters", "Reels"],
     art: "verdant",
     cover: shot("bj-posts"),
@@ -301,11 +301,11 @@ export type Chapter = {
 export const timeline: Chapter[] = [
   {
     org: "Booking Junction",
-    place: "Remote · bookingjunction.co.in",
-    kind: "Freelance",
-    roles: [{ title: "Designer", when: "22 Mar 2026 — now" }],
-    text: "Design for a B2B travel company's Instagram.",
-    points: ["Event posters and daily posts", "Destination reels"],
+    place: "Full-time · Remote · bookingjunction.co.in",
+    kind: "Job",
+    roles: [{ title: "Designer", when: "Mar 2026 — now" }],
+    text: "Full-time designer for a B2B travel company, owning all of the brand's design.",
+    points: ["Event posters, flyers and daily posts", "Reels and motion videos with voiceover", "Creatives for their hotel bookings"],
     href: "/showcase/#video-editing",
   },
   {
@@ -360,8 +360,8 @@ export const timeline: Chapter[] = [
   {
     org: "University of Delhi",
     kind: "Education",
-    roles: [{ title: "Bachelor of Arts (B.A.) in History", when: "Jun 2023 — Jun 2026" }],
-    text: "An undergraduate degree in History, studied alongside my design work.",
+    roles: [{ title: "Bachelor of Arts (B.A.) in History", when: "Jun 2023 — Mar 2027 · pursuing" }],
+    text: "An undergraduate degree in History, which I'm studying alongside my design work.",
     points: ["Bachelor of Arts, History"],
     href: "/about/#story",
   },
