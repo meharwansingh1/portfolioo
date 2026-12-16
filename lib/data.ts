@@ -115,7 +115,11 @@ export const projects: Project[] = [
       { name: "Kharag Singh Yudh · Part 41", meta: "Latest", to: "https://www.instagram.com/reel/De2-7D0BEHB/", image: reelCover("De2-7D0BEHB") },
       { name: "Kharag Singh Yudh · Part 40", meta: "AI cinematic reel", to: "https://www.instagram.com/reel/Dewq-vvTCi8/", image: reelCover("Dewq-vvTCi8") },
     ],
-    links: [{ label: "Instagram", href: "https://www.instagram.com/bhujangyy/" }],
+    links: [
+      { label: "bhujangyy.com", href: "https://bhujangyy.com" },
+      { label: "Instagram", href: "https://www.instagram.com/bhujangyy/" },
+      { label: "YouTube", href: "https://www.youtube.com/@bhujangyy" },
+    ],
   },
   {
     slug: "musafir-podcast",
@@ -238,10 +242,10 @@ export const projects: Project[] = [
     kind: "Concept websites",
     year: "2026",
     summary:
-      "Three concept websites, each with its own look and its own interaction — built to show range beyond this portfolio.",
+      "Three websites, each with its own look and its own interaction — built to show range beyond this portfolio.",
     highlights: [
       "Vectoristory: cinematic, a live starfield and an episode grid",
-      "Bhujangyy: Gurmukhi titles and an interactive ten-day picker",
+      "Bhujangyy: now live at bhujangyy.com, a cinematic scroll site with a 3D Nihang Singh character",
       "Rahgir: a fictional travel brand with SVG postcards and a live estimator",
     ],
     tags: ["Next.js", "Tailwind CSS", "TypeScript"],
@@ -249,12 +253,12 @@ export const projects: Project[] = [
     cover: shot("site-rahgir"),
     files: [
       { name: "Rahgir", meta: "Travel concept", to: "/lab/rahgir/", image: shot("site-rahgir") },
-      { name: "Bhujangyy", meta: "Brand concept", to: "/lab/bhujangyy/", image: shot("site-bhujangyy") },
+      { name: "Bhujangyy", meta: "Live · bhujangyy.com", to: "https://bhujangyy.com", image: shot("site-bhujangyy") },
       { name: "Vectoristory", meta: "Channel concept", to: "/lab/vectoristory/", image: shot("site-vectoristory") },
     ],
     links: [
       { label: "Open Rahgir", href: "/lab/rahgir/" },
-      { label: "Bhujangyy", href: "/lab/bhujangyy/" },
+      { label: "bhujangyy.com", href: "https://bhujangyy.com" },
       { label: "Vectoristory", href: "/lab/vectoristory/" },
     ],
   },
@@ -324,7 +328,7 @@ export const timeline: Chapter[] = [
     roles: [{ title: "Creator & designer", when: "2026 — now" }],
     text: "Cinematic Sikh storytelling around an original Nihang Singh character.",
     points: ["Kharag Singh Yudh: 40+ reels from the Dasam Granth", "Dussehra Mahatam with Giani Birbal Singh Ji: a reel and cover for every day"],
-    href: "/showcase/#ai-animation",
+    href: "https://bhujangyy.com",
   },
   {
     org: "Vectoristory",
